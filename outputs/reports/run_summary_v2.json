@@ -1,0 +1,60 @@
+{
+  "phase": "3+4 (Ensemble + Explainability)",
+  "dataset": {
+    "total_users": 1725,
+    "features": 27
+  },
+  "models": {
+    "isolation_forest": {
+      "weight": 0.4
+    },
+    "one_class_svm": {
+      "weight": 0.3
+    },
+    "autoencoder": {
+      "weight": 0.3,
+      "architecture": "64\u219232\u21928\u219232\u219264",
+      "threshold_percentile": 95,
+      "ae_threshold": 0.2249
+    },
+    "ensemble_threshold": 0.4883
+  },
+  "evaluation": {
+    "confusion_matrix": [
+      [
+        300,
+        0
+      ],
+      [
+        14,
+        31
+      ]
+    ],
+    "f1_score": 0.8158,
+    "auc_roc": 1.0
+  },
+  "risk_breakdown": {
+    "Normal": 314,
+    "High Risk: Behavioral (Addiction)": 16,
+    "High Risk: Compliance (Tax/Fraud)": 15
+  },
+  "explainability": {
+    "method": "Z-Score + Reconstruction Attribution",
+    "flagged_users_explained": 31,
+    "top_global_features": [
+      "income_per_withdrawal",
+      "income_volatility",
+      "p2p_trade_value",
+      "net_income_30d",
+      "withdrawal_to_deposit_ratio"
+    ]
+  },
+  "figures": [
+    "E:\\Minor Project 2\\gaming_anomaly_detection\\outputs\\figures\\fig5_model_votes.png",
+    "E:\\Minor Project 2\\gaming_anomaly_detection\\outputs\\figures\\fig6_roc_curves.png",
+    "E:\\Minor Project 2\\gaming_anomaly_detection\\outputs\\figures\\fig7_feature_importance.png",
+    "E:\\Minor Project 2\\gaming_anomaly_detection\\outputs\\figures\\fig8_zscore_heatmap.png",
+    "E:\\Minor Project 2\\gaming_anomaly_detection\\outputs\\figures\\fig9_autoencoder_analysis.png",
+    "E:\\Minor Project 2\\gaming_anomaly_detection\\outputs\\figures\\fig10_waterfall_explanations.png"
+  ]
+}

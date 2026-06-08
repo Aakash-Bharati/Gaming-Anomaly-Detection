@@ -1,0 +1,1784 @@
+{
+  "USR_01677": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.7577,
+    "top_features": [
+      [
+        "p2p_trade_value",
+        28.8109
+      ],
+      [
+        "net_income_30d",
+        24.9502
+      ],
+      [
+        "p2p_trade_count",
+        15.7986
+      ],
+      [
+        "withdrawal_to_deposit_ratio",
+        12.0185
+      ],
+      [
+        "withdrawal_count_30d",
+        10.2242
+      ],
+      [
+        "game_diversity_ratio",
+        10.0573
+      ]
+    ],
+    "z_scores": {
+      "session_duration_std": 1.892,
+      "session_count_7d": 0.794,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 9.52,
+      "deposit_count_30d": -2.384,
+      "deposit_amount_mean": -5.52,
+      "deposit_velocity_spike": -0.973,
+      "withdrawal_count_30d": 9.882,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "income_volatility": -0.684,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "time_of_day_bias": -1.062,
+      "account_age_days": -1.144,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.239,
+      "session_frequency_30d": 10.0,
+      "loss_chasing_index": -0.975,
+      "income_per_withdrawal": 2.616,
+      "deposits_per_session": -2.461,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01563": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.5589,
+    "top_features": [
+      [
+        "income_volatility",
+        33.7621
+      ],
+      [
+        "win_loss_volatility",
+        16.5854
+      ],
+      [
+        "deposit_amount_std",
+        16.0478
+      ],
+      [
+        "deposit_amount_mean",
+        12.2292
+      ],
+      [
+        "in_game_purchase_amount",
+        11.6807
+      ],
+      [
+        "session_intensity",
+        10.5824
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 10.0,
+      "session_duration_std": 10.0,
+      "session_count_7d": 4.967,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -2.955,
+      "win_loss_volatility": 10.0,
+      "deposit_count_30d": 5.244,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 10.0,
+      "deposit_velocity_spike": 3.912,
+      "withdrawal_to_deposit_ratio": -3.907,
+      "net_income_30d": -5.051,
+      "income_volatility": 10.0,
+      "p2p_trade_count": -1.206,
+      "p2p_trade_value": -1.544,
+      "time_of_day_bias": 6.477,
+      "account_age_days": -0.733,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 9.275,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 10.0,
+      "loss_chasing_index": 5.021,
+      "income_per_withdrawal": -1.93,
+      "deposits_per_session": 3.294,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01709": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.5871,
+    "top_features": [
+      [
+        "withdrawal_to_deposit_ratio",
+        27.6656
+      ],
+      [
+        "net_income_30d",
+        24.0014
+      ],
+      [
+        "p2p_trade_count",
+        15.8421
+      ],
+      [
+        "p2p_trade_value",
+        12.9045
+      ],
+      [
+        "withdrawal_count_30d",
+        11.1308
+      ],
+      [
+        "unique_games_played",
+        10.0511
+      ]
+    ],
+    "z_scores": {
+      "session_duration_std": 1.233,
+      "session_count_7d": 1.324,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 6.467,
+      "win_loss_volatility": -1.278,
+      "deposit_amount_mean": -3.396,
+      "deposit_velocity_spike": -1.195,
+      "withdrawal_count_30d": 10.0,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "income_volatility": 1.28,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "time_of_day_bias": -0.649,
+      "account_age_days": -1.011,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.489,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 0.805,
+      "loss_chasing_index": -1.041,
+      "income_per_withdrawal": 1.629,
+      "p2p_value_per_trade": -0.512,
+      "deposits_per_session": -1.223,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01658": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.5894,
+    "top_features": [
+      [
+        "net_income_30d",
+        32.7087
+      ],
+      [
+        "withdrawal_to_deposit_ratio",
+        16.6698
+      ],
+      [
+        "p2p_trade_count",
+        16.4714
+      ],
+      [
+        "p2p_trade_value",
+        13.3587
+      ],
+      [
+        "withdrawal_count_30d",
+        10.7005
+      ],
+      [
+        "game_diversity_ratio",
+        10.0513
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -1.478,
+      "session_duration_std": 1.322,
+      "session_count_7d": 0.794,
+      "session_count_30d": -10.0,
+      "win_loss_ratio": 7.272,
+      "win_loss_volatility": -1.333,
+      "deposit_amount_mean": -2.392,
+      "deposit_amount_std": -1.523,
+      "withdrawal_count_30d": 10.0,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "income_volatility": 1.353,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "account_age_days": -1.144,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.417,
+      "session_frequency_30d": -10.0,
+      "session_intensity": -1.838,
+      "income_per_withdrawal": 1.623,
+      "p2p_value_per_trade": -0.505,
+      "deposits_per_session": 1.134,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01610": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.5857,
+    "top_features": [
+      [
+        "income_volatility",
+        34.4837
+      ],
+      [
+        "deposit_amount_std",
+        16.3476
+      ],
+      [
+        "in_game_purchase_amount",
+        14.7287
+      ],
+      [
+        "session_intensity",
+        11.5595
+      ],
+      [
+        "net_income_30d",
+        -10.2939
+      ],
+      [
+        "session_duration_std",
+        10.2122
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 7.613,
+      "session_duration_std": 10.0,
+      "session_count_7d": 2.648,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -3.741,
+      "win_loss_volatility": 5.945,
+      "deposit_count_30d": 3.337,
+      "deposit_amount_mean": -1.273,
+      "deposit_amount_std": 10.0,
+      "deposit_velocity_spike": 5.949,
+      "withdrawal_to_deposit_ratio": -3.178,
+      "net_income_30d": -10.0,
+      "income_volatility": 10.0,
+      "p2p_trade_count": 0.723,
+      "p2p_trade_value": -1.767,
+      "time_of_day_bias": 3.94,
+      "account_age_days": -0.955,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 10.0,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 10.0,
+      "loss_chasing_index": 8.49,
+      "income_per_withdrawal": -3.59,
+      "p2p_value_per_trade": -0.758,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01648": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.5439,
+    "top_features": [
+      [
+        "income_volatility",
+        36.6768
+      ],
+      [
+        "win_loss_volatility",
+        20.0074
+      ],
+      [
+        "session_intensity",
+        12.5094
+      ],
+      [
+        "session_duration_std",
+        11.8336
+      ],
+      [
+        "deposit_amount_std",
+        11.2575
+      ],
+      [
+        "unique_games_played",
+        -10.3053
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 10.0,
+      "session_duration_std": 10.0,
+      "session_count_7d": 4.236,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -0.641,
+      "win_loss_volatility": 10.0,
+      "deposit_count_30d": 10.0,
+      "deposit_amount_mean": 5.677,
+      "deposit_amount_std": 10.0,
+      "deposit_velocity_spike": 3.595,
+      "withdrawal_count_30d": -1.186,
+      "withdrawal_to_deposit_ratio": -3.935,
+      "net_income_30d": -5.21,
+      "income_volatility": 10.0,
+      "p2p_trade_value": -2.065,
+      "time_of_day_bias": 3.043,
+      "account_age_days": -0.723,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 5.88,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 10.0,
+      "loss_chasing_index": 3.157,
+      "income_per_withdrawal": -2.805,
+      "p2p_value_per_trade": -0.827,
+      "deposits_per_session": 3.645,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01663": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.6538,
+    "top_features": [
+      [
+        "withdrawal_to_deposit_ratio",
+        29.8691
+      ],
+      [
+        "p2p_trade_count",
+        22.1613
+      ],
+      [
+        "net_income_30d",
+        15.4464
+      ],
+      [
+        "p2p_trade_value",
+        12.4904
+      ],
+      [
+        "withdrawal_count_30d",
+        12.0905
+      ],
+      [
+        "win_loss_ratio",
+        10.3205
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -0.842,
+      "session_count_7d": 1.059,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 9.765,
+      "win_loss_volatility": -0.993,
+      "deposit_count_30d": 1.43,
+      "deposit_amount_mean": -4.813,
+      "deposit_amount_std": -2.389,
+      "deposit_velocity_spike": 0.535,
+      "withdrawal_count_30d": 10.0,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "income_volatility": 1.675,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "account_age_days": -1.138,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.309,
+      "session_frequency_30d": 10.0,
+      "income_per_withdrawal": 0.518,
+      "p2p_value_per_trade": -0.622,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01657": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.5472,
+    "top_features": [
+      [
+        "withdrawal_to_deposit_ratio",
+        29.5288
+      ],
+      [
+        "net_income_30d",
+        21.6529
+      ],
+      [
+        "p2p_trade_value",
+        15.9843
+      ],
+      [
+        "withdrawal_count_30d",
+        12.1858
+      ],
+      [
+        "p2p_trade_count",
+        12.115
+      ],
+      [
+        "game_diversity_ratio",
+        10.0136
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -0.501,
+      "session_count_7d": 0.794,
+      "session_count_30d": -10.0,
+      "win_loss_ratio": 4.597,
+      "deposit_count_30d": 1.43,
+      "deposit_amount_mean": -3.214,
+      "deposit_amount_std": -1.639,
+      "deposit_velocity_spike": -1.226,
+      "withdrawal_count_30d": 10.0,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "income_volatility": 1.212,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "account_age_days": -1.144,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.631,
+      "session_frequency_30d": -10.0,
+      "session_intensity": -1.009,
+      "loss_chasing_index": -1.038,
+      "income_per_withdrawal": 0.856,
+      "deposits_per_session": 2.252,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01675": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.5764,
+    "top_features": [
+      [
+        "p2p_trade_value",
+        31.3583
+      ],
+      [
+        "withdrawal_to_deposit_ratio",
+        18.6682
+      ],
+      [
+        "net_income_30d",
+        16.5399
+      ],
+      [
+        "p2p_trade_count",
+        15.15
+      ],
+      [
+        "withdrawal_count_30d",
+        11.1318
+      ],
+      [
+        "unique_games_played",
+        10.0802
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -2.81,
+      "session_duration_std": -1.489,
+      "session_count_7d": 1.853,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 6.838,
+      "win_loss_volatility": 0.924,
+      "deposit_count_30d": 4.291,
+      "deposit_amount_mean": -4.101,
+      "deposit_amount_std": -1.496,
+      "withdrawal_count_30d": 10.0,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "income_volatility": 3.599,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "account_age_days": -1.06,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.284,
+      "session_frequency_30d": 10.0,
+      "session_intensity": -2.495,
+      "loss_chasing_index": -0.684,
+      "income_per_withdrawal": 0.931,
+      "deposits_per_session": 2.557,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01570": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.6094,
+    "top_features": [
+      [
+        "loss_chasing_index",
+        23.6585
+      ],
+      [
+        "income_volatility",
+        21.666
+      ],
+      [
+        "deposit_amount_std",
+        19.1373
+      ],
+      [
+        "session_duration_std",
+        12.7972
+      ],
+      [
+        "session_duration_mean",
+        12.1837
+      ],
+      [
+        "game_diversity_ratio",
+        -11.2139
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 9.964,
+      "session_duration_std": 10.0,
+      "session_count_7d": 1.589,
+      "session_count_30d": -10.0,
+      "win_loss_ratio": -7.129,
+      "win_loss_volatility": 5.982,
+      "deposit_count_30d": 10.0,
+      "deposit_amount_mean": -1.392,
+      "deposit_amount_std": 10.0,
+      "deposit_velocity_spike": 5.949,
+      "withdrawal_to_deposit_ratio": -3.238,
+      "net_income_30d": -1.577,
+      "income_volatility": 10.0,
+      "p2p_trade_count": 0.723,
+      "p2p_trade_value": -1.845,
+      "time_of_day_bias": 3.634,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 1.469,
+      "session_frequency_30d": -10.0,
+      "session_intensity": 5.359,
+      "loss_chasing_index": 10.0,
+      "income_per_withdrawal": -0.534,
+      "p2p_value_per_trade": -0.78,
+      "deposits_per_session": 10.0,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01723": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.5881,
+    "top_features": [
+      [
+        "withdrawal_to_deposit_ratio",
+        23.85
+      ],
+      [
+        "p2p_trade_value",
+        20.7456
+      ],
+      [
+        "p2p_trade_count",
+        18.1763
+      ],
+      [
+        "net_income_30d",
+        17.9535
+      ],
+      [
+        "withdrawal_count_30d",
+        11.498
+      ],
+      [
+        "unique_games_played",
+        10.0982
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -2.525,
+      "session_count_7d": 0.794,
+      "session_count_30d": -10.0,
+      "win_loss_ratio": 7.796,
+      "deposit_count_30d": 2.384,
+      "deposit_amount_mean": -6.716,
+      "deposit_amount_std": -1.262,
+      "deposit_velocity_spike": -0.565,
+      "withdrawal_count_30d": 10.0,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "time_of_day_bias": 0.736,
+      "account_age_days": -1.012,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.504,
+      "session_frequency_30d": -10.0,
+      "session_intensity": -2.605,
+      "loss_chasing_index": -0.775,
+      "income_per_withdrawal": 0.858,
+      "deposits_per_session": 2.741,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01539": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.7807,
+    "top_features": [
+      [
+        "income_per_withdrawal",
+        -32.575
+      ],
+      [
+        "win_loss_volatility",
+        15.2917
+      ],
+      [
+        "income_volatility",
+        13.6068
+      ],
+      [
+        "net_income_30d",
+        -13.2948
+      ],
+      [
+        "session_frequency_30d",
+        11.1095
+      ],
+      [
+        "deposit_amount_mean",
+        10.751
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 2.092,
+      "session_duration_std": 10.0,
+      "session_count_7d": 2.648,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -5.638,
+      "win_loss_volatility": 10.0,
+      "deposit_count_30d": 2.384,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 7.929,
+      "deposit_velocity_spike": 3.872,
+      "withdrawal_count_30d": -1.976,
+      "withdrawal_to_deposit_ratio": -3.935,
+      "net_income_30d": -10.0,
+      "income_volatility": 10.0,
+      "p2p_trade_count": 0.723,
+      "p2p_trade_value": -1.545,
+      "time_of_day_bias": 4.048,
+      "account_age_days": -0.765,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 8.636,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 8.035,
+      "loss_chasing_index": 9.089,
+      "income_per_withdrawal": -10.0,
+      "p2p_value_per_trade": -0.697,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01507": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.4929,
+    "top_features": [
+      [
+        "session_intensity",
+        18.6164
+      ],
+      [
+        "income_volatility",
+        17.4989
+      ],
+      [
+        "deposit_amount_mean",
+        15.067
+      ],
+      [
+        "win_loss_volatility",
+        12.8347
+      ],
+      [
+        "session_duration_std",
+        10.7351
+      ],
+      [
+        "deposit_count_30d",
+        10.4537
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 10.0,
+      "session_duration_std": 10.0,
+      "session_count_7d": 2.383,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -1.032,
+      "win_loss_volatility": 6.667,
+      "deposit_count_30d": 10.0,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 7.39,
+      "deposit_velocity_spike": 3.896,
+      "withdrawal_count_30d": -1.186,
+      "withdrawal_to_deposit_ratio": -3.603,
+      "net_income_30d": -5.845,
+      "income_volatility": 10.0,
+      "p2p_trade_count": -1.206,
+      "p2p_trade_value": -2.085,
+      "time_of_day_bias": 4.817,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 1.533,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 10.0,
+      "loss_chasing_index": 3.622,
+      "income_per_withdrawal": -3.173,
+      "p2p_value_per_trade": -0.634,
+      "deposits_per_session": 4.888,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01715": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.7206,
+    "top_features": [
+      [
+        "p2p_trade_value",
+        37.364
+      ],
+      [
+        "withdrawal_to_deposit_ratio",
+        21.21
+      ],
+      [
+        "net_income_30d",
+        12.5696
+      ],
+      [
+        "p2p_trade_count",
+        12.0179
+      ],
+      [
+        "withdrawal_count_30d",
+        11.3665
+      ],
+      [
+        "session_count_30d",
+        10.0252
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -1.865,
+      "session_duration_std": -2.323,
+      "session_count_7d": 0.53,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 7.408,
+      "deposit_count_30d": 2.384,
+      "deposit_amount_mean": -1.899,
+      "deposit_amount_std": -0.697,
+      "deposit_velocity_spike": -0.589,
+      "withdrawal_count_30d": 10.0,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "income_volatility": 0.549,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "time_of_day_bias": -0.635,
+      "account_age_days": -1.019,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.508,
+      "session_frequency_30d": 10.0,
+      "session_intensity": -1.503,
+      "loss_chasing_index": -0.776,
+      "income_per_withdrawal": 0.504,
+      "p2p_value_per_trade": 1.032,
+      "deposits_per_session": 1.526,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01560": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.5764,
+    "top_features": [
+      [
+        "income_volatility",
+        28.9708
+      ],
+      [
+        "win_loss_volatility",
+        20.2141
+      ],
+      [
+        "session_duration_std",
+        15.672
+      ],
+      [
+        "session_intensity",
+        12.7494
+      ],
+      [
+        "deposit_amount_std",
+        11.7685
+      ],
+      [
+        "deposit_amount_mean",
+        11.6672
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 10.0,
+      "session_duration_std": 10.0,
+      "session_count_7d": 3.971,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -2.432,
+      "win_loss_volatility": 10.0,
+      "deposit_count_30d": 6.198,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 10.0,
+      "deposit_velocity_spike": 4.329,
+      "withdrawal_to_deposit_ratio": -3.278,
+      "net_income_30d": -10.0,
+      "income_volatility": 10.0,
+      "p2p_trade_count": 0.723,
+      "p2p_trade_value": -1.504,
+      "time_of_day_bias": 4.273,
+      "account_age_days": -0.712,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 2.335,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 10.0,
+      "loss_chasing_index": 5.015,
+      "income_per_withdrawal": -3.272,
+      "p2p_value_per_trade": -0.685,
+      "deposits_per_session": 1.501,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01687": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.675,
+    "top_features": [
+      [
+        "withdrawal_to_deposit_ratio",
+        30.4487
+      ],
+      [
+        "p2p_trade_value",
+        28.9314
+      ],
+      [
+        "p2p_trade_count",
+        11.614
+      ],
+      [
+        "net_income_30d",
+        11.5497
+      ],
+      [
+        "withdrawal_count_30d",
+        11.4084
+      ],
+      [
+        "win_loss_ratio",
+        10.4165
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -0.577,
+      "session_duration_std": -2.323,
+      "session_count_7d": 1.324,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 9.765,
+      "deposit_count_30d": 1.43,
+      "deposit_amount_mean": -4.681,
+      "deposit_amount_std": -0.593,
+      "deposit_velocity_spike": 0.62,
+      "withdrawal_count_30d": 10.0,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "p2p_trade_count": 9.886,
+      "p2p_trade_value": 10.0,
+      "account_age_days": -1.073,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.353,
+      "session_frequency_30d": 10.0,
+      "p2p_value_per_trade": 0.855,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01682": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.7196,
+    "top_features": [
+      [
+        "net_income_30d",
+        36.5176
+      ],
+      [
+        "p2p_trade_count",
+        19.0323
+      ],
+      [
+        "withdrawal_to_deposit_ratio",
+        11.4898
+      ],
+      [
+        "game_diversity_ratio",
+        10.0637
+      ],
+      [
+        "unique_games_played",
+        10.0151
+      ],
+      [
+        "session_frequency_30d",
+        10.0126
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -2.609,
+      "session_duration_std": -2.323,
+      "session_count_7d": 1.059,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 6.067,
+      "win_loss_volatility": -1.124,
+      "deposit_count_30d": -1.43,
+      "deposit_amount_mean": -4.099,
+      "deposit_amount_std": -1.593,
+      "withdrawal_count_30d": 9.092,
+      "withdrawal_to_deposit_ratio": 9.456,
+      "net_income_30d": 10.0,
+      "income_volatility": 1.742,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 7.642,
+      "account_age_days": -1.078,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.367,
+      "session_frequency_30d": 10.0,
+      "session_intensity": -2.383,
+      "loss_chasing_index": -0.534,
+      "income_per_withdrawal": 2.814,
+      "p2p_value_per_trade": -0.679,
+      "deposits_per_session": -1.716,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01707": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.7522,
+    "top_features": [
+      [
+        "p2p_trade_value",
+        35.4196
+      ],
+      [
+        "withdrawal_to_deposit_ratio",
+        17.6287
+      ],
+      [
+        "p2p_trade_count",
+        15.6781
+      ],
+      [
+        "net_income_30d",
+        15.0476
+      ],
+      [
+        "session_count_30d",
+        10.0197
+      ],
+      [
+        "game_diversity_ratio",
+        -10.0067
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 0.686,
+      "session_duration_std": -2.323,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 9.765,
+      "win_loss_volatility": -1.032,
+      "deposit_count_30d": 1.43,
+      "deposit_amount_mean": -4.462,
+      "deposit_amount_std": -0.73,
+      "deposit_velocity_spike": 0.65,
+      "withdrawal_count_30d": 7.51,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "account_age_days": -1.087,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": -1.566,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 0.961,
+      "income_per_withdrawal": 2.229,
+      "deposits_per_session": 1.165,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01565": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.4942,
+    "top_features": [
+      [
+        "income_volatility",
+        32.8038
+      ],
+      [
+        "session_duration_std",
+        16.0569
+      ],
+      [
+        "deposit_amount_std",
+        16.0218
+      ],
+      [
+        "deposit_amount_mean",
+        10.9779
+      ],
+      [
+        "deposit_count_30d",
+        10.5822
+      ],
+      [
+        "session_intensity",
+        10.4725
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 6.156,
+      "session_duration_std": 10.0,
+      "session_count_7d": 4.501,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -3.061,
+      "win_loss_volatility": 6.259,
+      "deposit_count_30d": 10.0,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 10.0,
+      "deposit_velocity_spike": 5.949,
+      "withdrawal_count_30d": -1.186,
+      "withdrawal_to_deposit_ratio": -3.576,
+      "net_income_30d": -4.985,
+      "income_volatility": 10.0,
+      "p2p_trade_count": -1.206,
+      "p2p_trade_value": -2.174,
+      "time_of_day_bias": 6.377,
+      "account_age_days": -1.009,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 7.403,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 10.0,
+      "loss_chasing_index": 7.492,
+      "income_per_withdrawal": -2.675,
+      "p2p_value_per_trade": -0.758,
+      "deposits_per_session": 7.862,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01625": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.722,
+    "top_features": [
+      [
+        "income_per_withdrawal",
+        -33.5226
+      ],
+      [
+        "income_volatility",
+        14.2874
+      ],
+      [
+        "win_loss_volatility",
+        13.9161
+      ],
+      [
+        "net_income_30d",
+        -13.3279
+      ],
+      [
+        "session_intensity",
+        11.3207
+      ],
+      [
+        "session_duration_std",
+        11.0292
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 10.0,
+      "session_duration_std": 10.0,
+      "session_count_7d": 3.177,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -3.672,
+      "win_loss_volatility": 10.0,
+      "deposit_count_30d": 5.244,
+      "deposit_amount_mean": 9.539,
+      "deposit_amount_std": 9.0,
+      "deposit_velocity_spike": 4.548,
+      "withdrawal_count_30d": -1.976,
+      "withdrawal_to_deposit_ratio": -3.326,
+      "net_income_30d": -10.0,
+      "income_volatility": 10.0,
+      "p2p_trade_count": 0.723,
+      "p2p_trade_value": -1.698,
+      "time_of_day_bias": 3.765,
+      "account_age_days": -0.545,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 5.341,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 10.0,
+      "loss_chasing_index": 6.581,
+      "income_per_withdrawal": -10.0,
+      "p2p_value_per_trade": -0.739,
+      "deposits_per_session": 1.968,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01660": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.5815,
+    "top_features": [
+      [
+        "p2p_trade_value",
+        35.619
+      ],
+      [
+        "net_income_30d",
+        17.5678
+      ],
+      [
+        "withdrawal_to_deposit_ratio",
+        14.6627
+      ],
+      [
+        "p2p_trade_count",
+        13.9197
+      ],
+      [
+        "withdrawal_count_30d",
+        10.8928
+      ],
+      [
+        "unique_games_played",
+        10.0383
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -2.228,
+      "session_duration_std": -0.706,
+      "session_count_7d": 2.383,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 9.765,
+      "deposit_amount_mean": -6.004,
+      "deposit_amount_std": -2.278,
+      "withdrawal_count_30d": 10.0,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "income_volatility": 1.379,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "account_age_days": -1.082,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.496,
+      "session_frequency_30d": 10.0,
+      "session_intensity": -1.982,
+      "income_per_withdrawal": 1.482,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01628": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.5067,
+    "top_features": [
+      [
+        "income_volatility",
+        24.82
+      ],
+      [
+        "deposit_amount_std",
+        17.3071
+      ],
+      [
+        "in_game_purchase_amount",
+        17.0651
+      ],
+      [
+        "deposit_amount_mean",
+        15.4443
+      ],
+      [
+        "session_duration_std",
+        11.9227
+      ],
+      [
+        "session_frequency_30d",
+        10.2751
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 2.441,
+      "session_duration_std": 10.0,
+      "session_count_7d": 3.707,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -1.118,
+      "win_loss_volatility": 4.839,
+      "deposit_count_30d": 7.151,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 10.0,
+      "deposit_velocity_spike": 5.287,
+      "withdrawal_to_deposit_ratio": -3.301,
+      "net_income_30d": -10.0,
+      "income_volatility": 10.0,
+      "p2p_trade_count": -1.206,
+      "p2p_trade_value": -1.944,
+      "time_of_day_bias": 5.78,
+      "account_age_days": -0.575,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 10.0,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 6.827,
+      "loss_chasing_index": 4.921,
+      "income_per_withdrawal": -4.44,
+      "deposits_per_session": 2.919,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01688": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.6512,
+    "top_features": [
+      [
+        "p2p_trade_value",
+        40.2323
+      ],
+      [
+        "net_income_30d",
+        16.0277
+      ],
+      [
+        "p2p_trade_count",
+        12.9607
+      ],
+      [
+        "withdrawal_to_deposit_ratio",
+        12.7377
+      ],
+      [
+        "withdrawal_count_30d",
+        11.1738
+      ],
+      [
+        "win_loss_ratio",
+        10.0316
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -0.77,
+      "session_duration_std": -1.517,
+      "session_count_7d": 1.059,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 9.765,
+      "win_loss_volatility": -0.549,
+      "deposit_count_30d": 3.337,
+      "deposit_amount_mean": -5.643,
+      "deposit_amount_std": -2.237,
+      "deposit_velocity_spike": -1.26,
+      "withdrawal_count_30d": 10.0,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "income_volatility": -0.505,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "time_of_day_bias": 1.327,
+      "account_age_days": -1.108,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.242,
+      "session_frequency_30d": 10.0,
+      "loss_chasing_index": -1.092,
+      "income_per_withdrawal": 0.921,
+      "p2p_value_per_trade": 0.728,
+      "deposits_per_session": 2.635,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01668": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.6553,
+    "top_features": [
+      [
+        "net_income_30d",
+        34.5202
+      ],
+      [
+        "p2p_trade_count",
+        18.3065
+      ],
+      [
+        "withdrawal_to_deposit_ratio",
+        15.0264
+      ],
+      [
+        "session_frequency_30d",
+        10.0242
+      ],
+      [
+        "unique_games_played",
+        -10.0095
+      ],
+      [
+        "game_diversity_ratio",
+        -10.007
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": -1.081,
+      "session_count_7d": 1.589,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 1.195,
+      "win_loss_volatility": 0.715,
+      "deposit_count_30d": 3.337,
+      "deposit_amount_mean": -1.749,
+      "deposit_amount_std": -0.616,
+      "withdrawal_count_30d": 9.092,
+      "withdrawal_to_deposit_ratio": 10.0,
+      "net_income_30d": 10.0,
+      "income_volatility": 2.106,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 8.438,
+      "account_age_days": -1.144,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": -1.263,
+      "session_frequency_30d": 10.0,
+      "session_intensity": -0.578,
+      "income_per_withdrawal": 2.814,
+      "p2p_value_per_trade": -0.662,
+      "deposits_per_session": 2.336,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01552": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.7137,
+    "top_features": [
+      [
+        "income_volatility",
+        30.6162
+      ],
+      [
+        "in_game_purchase_amount",
+        15.7556
+      ],
+      [
+        "session_duration_std",
+        14.8552
+      ],
+      [
+        "win_loss_volatility",
+        13.3551
+      ],
+      [
+        "deposit_amount_mean",
+        12.0897
+      ],
+      [
+        "deposit_amount_std",
+        10.8216
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 2.568,
+      "session_duration_std": 10.0,
+      "session_count_7d": 4.236,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -1.83,
+      "win_loss_volatility": 10.0,
+      "deposit_count_30d": 9.058,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 9.806,
+      "deposit_velocity_spike": 4.464,
+      "withdrawal_count_30d": -1.976,
+      "withdrawal_to_deposit_ratio": -3.753,
+      "net_income_30d": 4.369,
+      "income_volatility": 10.0,
+      "p2p_trade_count": 0.723,
+      "p2p_trade_value": -1.684,
+      "time_of_day_bias": 4.902,
+      "account_age_days": -0.817,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 10.0,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 7.82,
+      "loss_chasing_index": 4.67,
+      "income_per_withdrawal": 5.836,
+      "p2p_value_per_trade": -0.735,
+      "deposits_per_session": 3.572,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01536": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.5403,
+    "top_features": [
+      [
+        "income_volatility",
+        31.6275
+      ],
+      [
+        "win_loss_volatility",
+        17.1376
+      ],
+      [
+        "loss_chasing_index",
+        14.4729
+      ],
+      [
+        "deposit_amount_mean",
+        11.9478
+      ],
+      [
+        "session_duration_std",
+        11.4287
+      ],
+      [
+        "session_intensity",
+        10.7141
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 4.052,
+      "session_duration_std": 10.0,
+      "session_count_7d": 2.912,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -6.564,
+      "win_loss_volatility": 10.0,
+      "deposit_count_30d": 1.43,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 4.596,
+      "deposit_velocity_spike": 5.27,
+      "withdrawal_count_30d": -1.186,
+      "withdrawal_to_deposit_ratio": -3.415,
+      "net_income_30d": -10.0,
+      "income_volatility": 10.0,
+      "p2p_trade_count": 0.723,
+      "p2p_trade_value": -1.675,
+      "time_of_day_bias": 6.457,
+      "account_age_days": -0.767,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 4.906,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 10.0,
+      "loss_chasing_index": 10.0,
+      "income_per_withdrawal": -6.102,
+      "p2p_value_per_trade": -0.733,
+      "deposits_per_session": -0.918,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01600": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.5163,
+    "top_features": [
+      [
+        "income_volatility",
+        39.7534
+      ],
+      [
+        "in_game_purchase_amount",
+        14.6825
+      ],
+      [
+        "deposit_amount_mean",
+        11.7484
+      ],
+      [
+        "deposit_amount_std",
+        10.7993
+      ],
+      [
+        "session_frequency_30d",
+        10.5239
+      ],
+      [
+        "session_count_30d",
+        10.1788
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 3.671,
+      "session_duration_std": 9.597,
+      "session_count_7d": 4.967,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": 1.097,
+      "win_loss_volatility": 5.291,
+      "deposit_count_30d": 7.151,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 9.24,
+      "deposit_velocity_spike": 3.645,
+      "withdrawal_to_deposit_ratio": -3.935,
+      "net_income_30d": -10.0,
+      "income_volatility": 10.0,
+      "p2p_trade_value": -1.778,
+      "time_of_day_bias": 6.352,
+      "account_age_days": -0.986,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 9.754,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 5.951,
+      "loss_chasing_index": 2.49,
+      "income_per_withdrawal": -4.089,
+      "p2p_value_per_trade": -0.669,
+      "deposits_per_session": 4.767,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01573": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.6399,
+    "top_features": [
+      [
+        "income_volatility",
+        27.6356
+      ],
+      [
+        "session_duration_std",
+        16.0617
+      ],
+      [
+        "deposit_amount_std",
+        13.8629
+      ],
+      [
+        "loss_chasing_index",
+        12.466
+      ],
+      [
+        "deposit_amount_mean",
+        12.1207
+      ],
+      [
+        "unique_games_played",
+        -10.5975
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 3.849,
+      "session_duration_std": 10.0,
+      "session_count_7d": 3.971,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -7.151,
+      "win_loss_volatility": 7.644,
+      "deposit_count_30d": 10.0,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 10.0,
+      "deposit_velocity_spike": 4.428,
+      "withdrawal_count_30d": -1.186,
+      "withdrawal_to_deposit_ratio": -3.338,
+      "net_income_30d": -10.0,
+      "income_volatility": 10.0,
+      "p2p_trade_count": -0.723,
+      "p2p_trade_value": -2.097,
+      "time_of_day_bias": 5.419,
+      "account_age_days": -1.003,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 4.055,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 6.883,
+      "loss_chasing_index": 10.0,
+      "income_per_withdrawal": -6.664,
+      "p2p_value_per_trade": -0.776,
+      "deposits_per_session": 8.388,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01719": {
+    "risk_category": 2,
+    "risk_label": "High Risk: Compliance (Tax/Fraud)",
+    "anomaly_score": 0.9021,
+    "top_features": [
+      [
+        "p2p_trade_value",
+        33.5445
+      ],
+      [
+        "net_income_30d",
+        22.5619
+      ],
+      [
+        "p2p_trade_count",
+        15.2877
+      ],
+      [
+        "withdrawal_to_deposit_ratio",
+        10.2886
+      ],
+      [
+        "game_diversity_ratio",
+        10.0616
+      ],
+      [
+        "session_frequency_30d",
+        -10.0147
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 0.548,
+      "session_duration_std": 0.591,
+      "session_count_7d": 1.059,
+      "session_count_30d": -10.0,
+      "win_loss_ratio": 8.784,
+      "win_loss_volatility": 0.945,
+      "deposit_amount_mean": -3.361,
+      "deposit_amount_std": -2.328,
+      "withdrawal_count_30d": 7.51,
+      "withdrawal_to_deposit_ratio": 9.365,
+      "net_income_30d": 10.0,
+      "income_volatility": 2.036,
+      "p2p_trade_count": 10.0,
+      "p2p_trade_value": 10.0,
+      "time_of_day_bias": 1.43,
+      "account_age_days": -1.103,
+      "unique_games_played": 10.0,
+      "in_game_purchase_amount": -1.593,
+      "session_frequency_30d": -10.0,
+      "session_intensity": -0.918,
+      "income_per_withdrawal": 3.279,
+      "deposits_per_session": 0.891,
+      "game_diversity_ratio": 10.0
+    }
+  },
+  "USR_01587": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.5201,
+    "top_features": [
+      [
+        "income_volatility",
+        18.6132
+      ],
+      [
+        "session_duration_std",
+        17.9104
+      ],
+      [
+        "win_loss_volatility",
+        16.8972
+      ],
+      [
+        "in_game_purchase_amount",
+        16.5938
+      ],
+      [
+        "deposit_amount_mean",
+        14.8121
+      ],
+      [
+        "session_intensity",
+        10.581
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 5.167,
+      "session_duration_std": 10.0,
+      "session_count_7d": 2.118,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -1.195,
+      "win_loss_volatility": 9.889,
+      "deposit_count_30d": 10.0,
+      "deposit_amount_mean": 10.0,
+      "deposit_amount_std": 7.313,
+      "deposit_velocity_spike": 4.907,
+      "withdrawal_to_deposit_ratio": -3.752,
+      "net_income_30d": -10.0,
+      "income_volatility": 10.0,
+      "p2p_trade_value": -2.08,
+      "time_of_day_bias": 5.61,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 10.0,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 10.0,
+      "loss_chasing_index": 4.633,
+      "income_per_withdrawal": -4.666,
+      "p2p_value_per_trade": -0.809,
+      "deposits_per_session": 3.754,
+      "game_diversity_ratio": -10.0
+    }
+  },
+  "USR_01541": {
+    "risk_category": 1,
+    "risk_label": "High Risk: Behavioral (Addiction)",
+    "anomaly_score": 0.5534,
+    "top_features": [
+      [
+        "income_volatility",
+        32.5768
+      ],
+      [
+        "session_duration_std",
+        16.236
+      ],
+      [
+        "deposit_amount_std",
+        14.9937
+      ],
+      [
+        "in_game_purchase_amount",
+        14.8692
+      ],
+      [
+        "win_loss_volatility",
+        11.2392
+      ],
+      [
+        "session_intensity",
+        10.5871
+      ]
+    ],
+    "z_scores": {
+      "session_duration_mean": 6.718,
+      "session_duration_std": 10.0,
+      "session_count_7d": 3.971,
+      "session_count_30d": 10.0,
+      "win_loss_ratio": -1.755,
+      "win_loss_volatility": 8.544,
+      "deposit_count_30d": 10.0,
+      "deposit_amount_mean": -5.389,
+      "deposit_amount_std": 10.0,
+      "deposit_velocity_spike": 4.026,
+      "withdrawal_to_deposit_ratio": -2.934,
+      "net_income_30d": -10.0,
+      "income_volatility": 10.0,
+      "p2p_trade_count": -1.206,
+      "p2p_trade_value": -2.132,
+      "time_of_day_bias": 3.255,
+      "unique_games_played": -10.0,
+      "in_game_purchase_amount": 10.0,
+      "session_frequency_30d": 10.0,
+      "session_intensity": 10.0,
+      "loss_chasing_index": 4.188,
+      "income_per_withdrawal": -4.114,
+      "p2p_value_per_trade": -0.699,
+      "deposits_per_session": 6.833,
+      "game_diversity_ratio": -10.0
+    }
+  }
+}
